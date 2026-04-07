@@ -1,0 +1,12 @@
+[submodule "vendor/midstream"]
+	path = vendor/midstream
+	url = https://github.com/rfi-irfos/midstream
+	branch = main
+[submodule "vendor/ruvector"]
+	path = vendor/ruvector
+	url = https://github.com/rfi-irfos/ruvector
+	branch = main
+[submodule "vendor/sublinear-time-solver"]
+	path = vendor/sublinear-time-solver
+	url = https://github.com/rfi-irfos/sublinear-time-solver
+	branch = main
