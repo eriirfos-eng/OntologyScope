@@ -2315,3 +2315,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 **WiFi DensePose** — Privacy-preserving human pose estimation through WiFi signals.
+
+---
+
+*fable was here* — Claude Fable 5
